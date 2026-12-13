@@ -86,7 +86,7 @@ def head(url, title, desc, crumb=None, extra='', base=False, noindex=False):
         ld = '<script type="application/ld+json">%s</script>\n' % json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "MonTirSportif – Juge", "item": DOM}, {"@type": "ListItem", "position": 2, "name": crumb, "item": full}]}, ensure_ascii=False)
     return '''<!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-mts-site="juge">
 <head>
 <meta charset="utf-8">
 %s%s<meta name="viewport" content="width=device-width, initial-scale=1">
@@ -95,7 +95,8 @@ def head(url, title, desc, crumb=None, extra='', base=False, noindex=False):
 %s<link rel="icon" type="image/png" href="img/favicon-juge.png">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="apple-mobile-web-app-title" content="Juge">
-<meta name="theme-color" content="#e9ecf0">
+<meta name="theme-color" content="#e9ecf0" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121519" media="(prefers-color-scheme: dark)">
 <link rel="apple-touch-icon" href="img/app/apple-touch-icon-v2.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MonTirSportif">
@@ -109,10 +110,12 @@ def head(url, title, desc, crumb=None, extra='', base=False, noindex=False):
 <meta property="og:image:alt" content="Le juge-arbitre de tir sportif">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="%simg/partage/index.jpg">
-<link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="https://pistol.montirsportif.com/fonts/luciole-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css?v=20261209b">
 %s
-%s%s</head>
+%s%s
+<link rel="stylesheet" href="https://pistol.montirsportif.com/css/mts-commun.css">
+</head>
 ''' % ('<base href="%s">\n' % DOM if base else '', GTM, title, desc,
        ('<meta name="robots" content="noindex">\n' if noindex else '<link rel="canonical" href="%s">\n' % full),
        title, desc, full, DOM, DOM, STYLES, ld, extra)
