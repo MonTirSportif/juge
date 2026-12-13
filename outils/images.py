@@ -11,8 +11,8 @@ subprocess.run(['fc-cache', '-f'], check=False)
 import cairocffi as cairo
 from PIL import Image
 NAVY = (0x1b/255, 0x3d/255, 0x8f/255)
-RED = (0xc4/255, 0x30/255, 0x2b/255)
-ACC = '#c4302b'
+RED = (0xa6/255, 0x1e/255, 0x4d/255)
+ACC = '#A61E4D'
 
 
 def jacket(cx, cy, s, cr, col=RED):
