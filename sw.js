@@ -1,6 +1,6 @@
 /* MonTirSportif – site Juge : fonctionnement hors connexion (application installable).
    À chaque modification importante du site, augmenter VERSION pour que les téléphones récupèrent la nouvelle version. */
-var VERSION = 'mts-juge-2026-12-13-couleur';
+var VERSION = 'mts-juge-2026-12-13-couleur-qcm';
 var PRECACHE = [
   "./",
   "img/icones.svg",
@@ -27,9 +27,9 @@ var PRECACHE = [
   "img/picto-juge.webp",
   "img/favicon-juge.png",
   "js/listen.js",
-  "js/nav.js?v=20261213stab",
-  "js/search.js?v=20261212j",
-  "js/share.js?v=20261212j",
+  "js/nav.js?v=20261213stabq14",
+  "js/search.js?v=20261212jq14",
+  "js/share.js?v=20261212jq14",
   "manifest.webmanifest"
 ];
 
