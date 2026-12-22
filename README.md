@@ -11,6 +11,6 @@ mêmes scripts (`js/nav.js`, `js/search.js`, `js/share.js`, `js/listen.js`), app
 - Couleur du site : #A61E4D (la veste rouge).
 - Le squelette a été fabriqué une fois par `outils/build.py` et `outils/images.py`, à partir des dépôts handi et pistol.
   On modifie ensuite les pages directement : relancer ces scripts réécrirait les pages.
-- Bibliothèque : les documents sont dans `data/bibliotheque.txt` (une ligne par document) ; `python3 outils/bibliotheque.py` met la page à jour.
+- Bibliothèque : les documents sont dans `data/bibliotheque.txt` (une ligne par document) ; `python3 outils/bibliotheque.py` puis `python3 outils/index_bibliotheque.py` mettent à jour la page et la recherche.
 - Après l’ajout d’une page : l’ajouter au menu (`<nav id="nav">`), au fil d’Ariane (`js/nav.js`, liste `T`),
   à `sitemap.xml`, à `sw.js` (liste `PRECACHE`, et changer `VERSION`) et à l’index de recherche `js/search-index.js`.
