@@ -64,6 +64,11 @@
     Object.keys(NOMS).forEach(function (k) { var v = (o[k] || [])[0] || '', s = $(NOMS[k]); s.value = A('option', s).some(function (x) { return x.value === v; }) ? v : ''; });
   }
   function lire(ch) { var o = {}; try { new URLSearchParams(ch).forEach(function (v, k) { if (k === 'q' || k === 'tri') o[k] = v; else if (CL.indexOf(k) >= 0) (o[k] = o[k] || []).push(v); }); } catch (x) {} return o; }
+  /* sommaire : une rubrique masquée par la recherche ou le rangement réapparaît quand on la choisit */
+  document.addEventListener('click', function (ev) {
+    var a = ev.target.closest('a[href^="#doc-"]'); if (!a) return;
+    var g = $(a.getAttribute('href').slice(1)); if (g && g.hidden) { regler({}); $('bi-tri').value = 'groupe'; maj(); }
+  }, true);
   F.addEventListener('submit', function (ev) { ev.preventDefault(); $('bi-q').blur(); });
   F.addEventListener('input', function () { maj(); }); F.addEventListener('change', function () { maj(); });
   document.addEventListener('click', function (ev) {
