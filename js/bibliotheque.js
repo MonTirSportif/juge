@@ -11,13 +11,13 @@
   var docs = A('.bi-doc').map(function (el, i) {
     function l(k) { return (el.getAttribute('data-' + k) || '').split('|').filter(Boolean); }
     return { el: el, ul: el.parentNode, i: i, d: el.getAttribute('data-d'), q: ' ' + el.getAttribute('data-q'), t: norme(el.querySelector('b').textContent),
-      type: l('type'), disc: l('disc'), dist: l('dist'), suj: l('suj'), an: l('an') };
+      type: l('type'), disc: l('disc'), dist: l('dist'), suj: l('suj'), an: l('an'), org: l('org'), lg: l('lg') };
   });
-  var groupes = A('.bi-gr'), plat = $('bi-plat'), CL = ['type', 'disc', 'dist', 'suj', 'an'], NOMS = { disc: 'bi-disc', suj: 'bi-suj', an: 'bi-an' };
+  var groupes = A('.bi-gr'), plat = $('bi-plat'), CL = ['type', 'disc', 'dist', 'suj', 'an', 'org', 'lg'], NOMS = { disc: 'bi-disc', suj: 'bi-suj', an: 'bi-an', org: 'bi-org', lg: 'bi-lg' };
   function etat() {
     var e = { q: $('bi-q').value, tri: $('bi-tri').value, type: [], dist: [] };
     A('input[data-f]', F).forEach(function (c) { if (c.checked) e[c.getAttribute('data-f')].push(c.value); });
-    ['disc', 'suj', 'an'].forEach(function (k) { e[k] = $(NOMS[k]).value ? [$(NOMS[k]).value] : []; });
+    Object.keys(NOMS).forEach(function (k) { e[k] = $(NOMS[k]).value ? [$(NOMS[k]).value] : []; });
     return e;
   }
   function mots(q) { return norme(q).replace(/(\d+) ?(m|metres?)\b/g, '$1 m').split(' ').filter(function (m) { return m && !VIDES[m]; }); }
@@ -41,7 +41,7 @@
     groupes.forEach(function (g) { g.hidden = e.tri !== 'groupe' || !g.querySelector('.bi-doc:not([hidden])'); });
     /* nombre de documents derrière chaque choix */
     A('input[data-f]', F).forEach(function (c) { var x = nb(e, M, c.getAttribute('data-f'), c.value); c.parentNode.querySelector('small').textContent = x; c.parentNode.classList.toggle('vide', !x && !c.checked); });
-    ['disc', 'suj', 'an'].forEach(function (k) { A('option', $(NOMS[k])).forEach(function (o) { if (!o.value) return; var x = nb(e, M, k, o.value); o.textContent = o.value + ' (' + x + ')'; o.disabled = !x && !o.selected; }); });
+    Object.keys(NOMS).forEach(function (k) { A('option', $(NOMS[k])).forEach(function (o) { if (!o.value) return; var x = nb(e, M, k, o.value); o.textContent = o.value + ' (' + x + ')'; o.disabled = !x && !o.selected; }); });
     /* critères en cours */
     var act = [];
     if (e.q.trim()) act.push(['q', '', '« ' + e.q.trim() + ' »']);
@@ -61,7 +61,7 @@
   function regler(o) {
     $('bi-q').value = o.q || ''; if (o.tri && $('bi-tri').querySelector('option[value="' + o.tri + '"]')) $('bi-tri').value = o.tri;
     A('input[data-f]', F).forEach(function (c) { c.checked = (o[c.getAttribute('data-f')] || []).indexOf(c.value) >= 0; });
-    ['disc', 'suj', 'an'].forEach(function (k) { var v = (o[k] || [])[0] || '', s = $(NOMS[k]); s.value = A('option', s).some(function (x) { return x.value === v; }) ? v : ''; });
+    Object.keys(NOMS).forEach(function (k) { var v = (o[k] || [])[0] || '', s = $(NOMS[k]); s.value = A('option', s).some(function (x) { return x.value === v; }) ? v : ''; });
   }
   function lire(ch) { var o = {}; try { new URLSearchParams(ch).forEach(function (v, k) { if (k === 'q' || k === 'tri') o[k] = v; else if (CL.indexOf(k) >= 0) (o[k] = o[k] || []).push(v); }); } catch (x) {} return o; }
   F.addEventListener('submit', function (ev) { ev.preventDefault(); $('bi-q').blur(); });

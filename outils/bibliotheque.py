@@ -23,15 +23,21 @@ for li in open('data/bibliotheque.txt', encoding='utf-8'):
     l = lambda x: [y.strip() for y in x.split(',') if y.strip()]
     docs.append(dict(g=c[0], type=c[1], t=c[2], d=c[3], disc=l(c[4]), dist=l(c[5]), suj=l(c[6]), lg=c[7], u=c[8] if c[8].startswith('http') else base + c[8], mots=c[9], note=c[10]))
 assert len({x['u'] for x in docs}) == len(docs), 'adresse en double'
+def org(u): return 'ISSF' if 'issf-sports.org' in u else 'WSPS (para-tir)' if 'paralympic.org' in u else 'FFTir'
+LG = {'fr': 'Français', 'en': 'Anglais'}
+def ext(u):
+    u = u.lower()
+    return 'ZIP' if u.endswith('zip') else 'Excel' if u.endswith('xlsx') else 'PDF'
+for x in docs: x['org'] = org(x['u']); x['lgn'] = LG[x['lg']]
 def item(x):
     tags = x['disc'] + x['dist'] + x['suj']
-    q = norme(' '.join([x['t'], x['type'], x['g'], x['mots'], date(x['d'])] + tags + (['anglais'] if x['lg'] == 'en' else [])))
+    q = norme(' '.join([x['t'], x['type'], x['g'], x['mots'], date(x['d'])] + tags + [x['org']] + (['anglais'] if x['lg'] == 'en' else [])))
     q = ' '.join(dict.fromkeys(q.split()))
     J = lambda v: E('|'.join(v))
-    return ('<li class="bi-doc" data-d="%s" data-type="%s" data-disc="%s" data-dist="%s" data-suj="%s" data-an="%s" data-lg="%s" data-q="%s">'
-      '<a href="%s" target="_blank" rel="noopener"><span class="bi-ty">%s</span><b>%s</b> <span class="bi-pdf">PDF ↗<span class="bi-vh"> (nouvel onglet)</span></span></a>'
-      '<p class="bi-inf">%s · <time datetime="%s">%s</time>%s</p>%s</li>') % (cle(x['d']), E(x['type']), J(x['disc']), J(x['dist']), J(x['suj']), x['d'][:4], x['lg'], q,
-      E(x['u']), E(x['type']), V(x['t']), V(' · '.join('Toutes disciplines' if y == 'Toutes' else y for y in tags)), x['d'], date(x['d']), ' · en anglais' if x['lg'] == 'en' else '', '<p class="bi-note">%s</p>' % E(x['note']) if x['note'] else '')
+    return ('<li class="bi-doc" data-d="%s" data-type="%s" data-disc="%s" data-dist="%s" data-suj="%s" data-an="%s" data-lg="%s" data-org="%s" data-q="%s">'
+      '<a href="%s" target="_blank" rel="noopener"><span class="bi-ty">%s</span><b>%s</b> <span class="bi-pdf">%s ↗<span class="bi-vh"> (nouvel onglet)</span></span></a>'
+      '<p class="bi-inf">%s · <time datetime="%s">%s</time>%s</p>%s</li>') % (cle(x['d']), E(x['type']), J(x['disc']), J(x['dist']), J(x['suj']), x['d'][:4], x['lgn'], E(x['org']), q,
+      E(x['u']), E(x['type']), V(x['t']), ext(x['u']), V(' · '.join('Toutes disciplines' if y == 'Toutes' else y for y in tags)), x['d'], date(x['d']), ' · ' + E(x['org']) + (' · en anglais' if x['lg'] == 'en' else ''), '<p class="bi-note">%s</p>' % E(x['note']) if x['note'] else '')
 G = collections.OrderedDict()
 for x in docs: G.setdefault(x['g'], []).append(x)
 liste = '\n'.join('<div class="bi-gr"><h3>%s</h3><ul class="bi-l">\n%s\n</ul></div>' % (E(g), '\n'.join(item(x) for x in v)) for g, v in G.items())
@@ -46,7 +52,7 @@ def puces(k, v): return ''.join('<label class="bi-p"><input type="checkbox" data
 ans = sorted({x['d'][:4] for x in docs}, reverse=True)
 R = {'LISTE': '\n' + liste + '\n',
      'DISC': opts(sorted((v for v in uniq('disc') if v != 'Toutes'), key=norme)), 'SUJ': opts(sorted(uniq('suj'), key=norme)),
-     'AN': opts(ans), 'TYPE': puces('type', uniq('type')), 'DIST': puces('dist', sorted(uniq('dist'), key=lambda s: int(s.split()[0]))),
+     'ORG': opts(uniq('org')), 'LG': opts(['Français', 'Anglais']), 'AN': opts(ans), 'TYPE': puces('type', uniq('type')), 'DIST': puces('dist', sorted(uniq('dist'), key=lambda s: int(s.split()[0]))),
      'NB': str(len(docs)), 'RELEVE': '<time datetime="%s">%s</time>' % (releve, date(releve))}
 p = 'bibliotheque.html'; t = open(p, encoding='utf-8').read()
 for k, v in R.items():
