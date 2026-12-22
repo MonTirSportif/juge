@@ -1,0 +1,73 @@
+# Bibliothèque du juge-arbitre : une ligne par document. Après modification : python3 outils/bibliotheque.py
+# groupe | type | titre | date (AAAA, AAAA-MM ou AAAA-MM-JJ) | disciplines | distances | sujets | langue | adresse | mots en plus pour la recherche | remarque
+@releve 2026-12-21
+@base https://www.fftir.org/wp-content/uploads/
+Se former | Livret | Livret du juge-arbitre n° 1 | 2019-01 | Toutes | | Formation | fr | https://fftir.org/images/documents/livret_1_juge_arbitre_janvier_2019.pdf | devenir examen premier degré |
+Se former | Livret | Livret du juge-arbitre n° 2 | 2017-10 | Toutes | | Formation | fr | https://fftir.org/images/documents/livret_2_juge_arbitre_3_10_2017_diffusion.pdf | devenir examen |
+Se former | Livret | Livret de l’arbitre jeune | 2017-10 | Toutes, École de tir | | Formation | fr | https://fftir.org/images/documents/livret_arbitre_jeune_3_10_2017_diffusion.pdf | devenir enfant |
+Carabine et pistolet | Note d’arbitrage | Application du nouveau règlement ISSF pour 2026 | 2026-08-07 | Carabine, Pistolet, Plateau, Para-tir | 10 m, 25 m, 50 m | Règles générales, Finales, Temps de tir, Équipement | fr | 2026/08/Application-nouveau-reglement-ISSF-pour-2026.v4-1.pdf | saison 2026-2027 changements nouveautés vitesse cible |
+Carabine et pistolet | Note d’arbitrage | Règle 2026 : les poignées de pistolet | 2026-08 | Pistolet, Para-tir | 10 m, 25 m, 50 m | Équipement | fr | 2026/08/Explications-regle-crosse-pistolet-2026_diffusion-1.pdf | crosse contrôle |
+Carabine et pistolet | Note d’arbitrage | Support de carabine et position prêt | 2024-10 | Carabine | | Équipement, Règles générales | fr | 2024/10/Circulaire-pour-support-carabine-et-position-pret-du-reglement-ISSF.pdf | circulaire potence |
+Carabine et pistolet | Note d’arbitrage | Largeur de la plaque de couche | 2024-01 | Carabine | | Équipement | fr | 2024/01/note-arbitrage-largeur-plaque-de-couche.pdf | crosse contrôle |
+Carabine et pistolet | Note d’arbitrage | Temps de tir à la carabine, ISSF et para-tir | 2026-07-27 | Carabine, Para-tir | 10 m, 50 m | Temps de tir | fr | 2026/08/temps-de-tir-carabine-MAJ-27-07-2026-1.pdf | durée wsps olympiade 2028 chrono |
+Carabine et pistolet | Note d’arbitrage | Règlement ISSF 2025 : articles non applicables en France (page 1) | 2025-07 | Carabine, Pistolet | 10 m, 25 m, 50 m | Règles générales | fr | 2025/07/ISSF-2025-Points-NON-applicables-en-France-v1-3.pdf | exceptions points |
+Carabine et pistolet | Note d’arbitrage | Règlement ISSF 2025 : articles non applicables en France (page 2) | 2025-07 | Carabine, Pistolet | 10 m, 25 m, 50 m | Règles générales | fr | 2025/07/ISSF-2025-Points-NON-applicables-en-France-v1-4.pdf | exceptions points |
+Carabine et pistolet | Note d’arbitrage | Chargeur 5 coups pour les pistolets 10 m | 2025-07 | Pistolet | 10 m | Équipement | fr | 2025/07/note-chargeur-5-coups-3.pdf | vitesse standard |
+Carabine et pistolet | Mémento | Commandements des épreuves à 10 m | 2026-08 | Carabine, Pistolet, Para-tir | 10 m | Commandements | fr | 2026/08/Memento-pas-de-tir-10M_2026.pdf | pas de tir ordres |
+Carabine et pistolet | Mémento | Commandements des finales à 10 m | 2026-08 | Carabine, Pistolet, Para-tir | 10 m | Commandements, Finales | fr | 2026/08/Memento-Finales-10M-2026.pdf | ordres |
+Carabine et pistolet | Mémento | Commandements des finales de vitesse à 10 m, cibles électroniques | 2026-08 | Pistolet | 10 m | Commandements, Finales, Cibles | fr | 2026/08/Memento-Finales-10M-2026-Pistolet-Vitesse-sur-Cibles-Electro.pdf | ordres 5 coups ciblerie |
+Carabine et pistolet | Mémento | Commandements des épreuves à 25 m | 2026-09 | Pistolet, Para-tir | 25 m | Commandements | fr | 2026/09/Memento-pas-de-tir-25m_2026-1.pdf | pas de tir ordres vitesse olympique précision |
+Carabine et pistolet | Mémento | Commandements des épreuves à 25 m, cibles électroniques | 2026-08 | Pistolet, Para-tir | 25 m | Commandements, Cibles | fr | 2026/08/Memento-pas-de-tir-25m_2026.pdf | pas de tir ordres ciblerie |
+Carabine et pistolet | Mémento | Commandements des finales à 25 m | 2026-08 | Pistolet, Para-tir | 25 m | Commandements, Finales | fr | 2026/08/Memento-Finales-25M-2026.pdf | ordres |
+Carabine et pistolet | Mémento | Utiliser les cibles électroniques à 25 m | 2026-08 | Pistolet, Para-tir | 25 m | Cibles | fr | 2026/08/Memento-utilisation-Cibles-Electroniques-25m_2025.pdf | ciblerie |
+Carabine et pistolet | Mémento | Commandements des épreuves à 50 m | 2026-08 | Carabine, Pistolet, Para-tir | 50 m | Commandements | fr | 2026/08/Memento-pas-de-tir-50m_2026.pdf | pas de tir ordres |
+Carabine et pistolet | Règlement | Règles techniques générales ISSF | 2026-10 | Carabine, Pistolet, Cible mobile, Plateau | | Règles générales | fr | 2026/12/Reglement_ISSF_2025_RTG_diffusion.pdf | rtg |
+Carabine et pistolet | Règlement | Règles de la carabine ISSF | 2026-10 | Carabine | 10 m, 50 m | Règles générales | fr | 2026/12/Reglement_ISSF_2025_Carabine_diffusion.pdf | 300 m |
+Carabine et pistolet | Règlement | Règles du pistolet ISSF | 2026-10 | Pistolet | 10 m, 25 m, 50 m | Règles générales | fr | 2026/12/Reglement_ISSF_2025_Pistolet_diffusion.pdf | |
+Carabine et pistolet | Règlement | Règles du pistolet à air 5 coups ISSF | 2026-10 | Pistolet | 10 m | Règles générales | fr | 2026/12/Reglement_ISSF_2026_Pistolet_10m_5-coups_Diffusion.pdf | vitesse standard |
+Carabine et pistolet | Règlement | Règles de la cible mobile ISSF | 2023-09 | Cible mobile, Carabine | | Règles générales | fr | 2023/09/Reglement_ISSF_2023_CibleMobile_HC.pdf | sanglier |
+Carabine et pistolet | Règlement | Annexe : règles des cibles papier ISSF | 2026-08 | Carabine, Pistolet | | Cibles | fr | 2026/08/Reglement_ISSF_2025_Annexe-Regles-Cibles-Papier_diffusion.pdf | carton |
+Plateau | Règlement | Règles du plateau ISSF | 2026-11 | Plateau | | Règles générales | fr | 2026/11/Reglement-ISSF-2026-Version-novembre-26.pdf | fosse skeet trap |
+Plateau | Règlement | Règles du plateau ISSF par équipe mixte | 2026-10 | Plateau | | Règles générales | fr | 2026/10/Reglement-ISSF-2026-Version-octobre-26-MME-V2.pdf | fosse skeet trap mme |
+Plateau | Mémento | Arbitrer le skeet olympique | 2020-12 | Plateau | | Conduite du tir | fr | 2020/12/memento_arbitrage_plateaux_so.pdf | so |
+Plateau | Mémento | Arbitrer la fosse olympique | 2020-12 | Plateau | | Conduite du tir | fr | 2020/12/memento_arbitrage_plateaux_fo.pdf | fo trap |
+Plateau | Mémento | Arbitrer le double trap | 2020-12 | Plateau | | Conduite du tir | fr | 2020/12/memento_arbitrage_plateaux_dt.pdf | dt |
+Para-tir | Règlement | Règlement du para-tir WSPS | 2026-08 | Para-tir | | Règles générales | fr | 2026/08/Reglement-WSPS-diffusion-francais-2026.pdf | handisport handi paralympique |
+Para-tir | Règlement | Annexes du règlement du para-tir WSPS | 2026-08 | Para-tir | | Règles générales | en | 2026/08/WSPS-Rulebook-Appendices-2026.pdf | handisport handi appendices |
+Para-tir | Règlement | Annexe : épreuves françaises de para-tir | 2025-05 | Para-tir | | Règles générales | fr | 2025/05/Reglement-Para-Epreuves-Francaises-Mai-2025.pdf | handisport handi |
+École de tir | Règlement | Règlement des écoles de tir | 2026-11-17 | École de tir, Carabine, Pistolet | 10 m | Règles générales | fr | 2026/11/reglement-ET-2027-20261112_1822.pdf | edt jeunes poussin benjamin minime 2027 |
+École de tir | Règlement | Règlement des écoles de tir, plateau | 2026-02-13 | École de tir, Plateau | | Règles générales | fr | 2026/03/RGS-EDT-PLATEAU-2026-V2-2.pdf | edt jeunes fosse |
+École de tir | Mémento | Commandements des épreuves d’école de tir à 10 m | 2026-08 | École de tir, Carabine, Pistolet | 10 m | Commandements | fr | 2026/08/Memento-pas-de-tir-10M-_EdT_2026.pdf | edt jeunes pas de tir ordres |
+École de tir | Mémento | Commandements de l’épreuve 3 × 20 d’école de tir | 2026-08 | École de tir, Carabine | 10 m | Commandements | fr | 2026/08/Memento-pas-de-tir-10M-_EdT_3x20_2026.pdf | edt jeunes 3x20 trois positions ordres |
+Arbalète | Règlement | Règlement de l’arbalète match IAU | 2020-03-10 | Arbalète | 10 m, 30 m | Règles générales | fr | 2020/12/REGLEMENT-IAU-FRANCAIS-2020-MAJ-10-03-2020.pdf | |
+Arbalète | Règlement | Règlement de l’arbalète field IAU | 2026-03-02 | Arbalète | 10 m, 18 m | Règles générales | fr | 2026/07/Reglement-Field-FR-MARS_2026_Word-7.pdf | ir 900 65 m 50 m 35 m |
+Arbalète | Mémento | Commandements des épreuves d’arbalète | 2026-12-08 | Arbalète | | Commandements | fr | 2026/12/memento_arbalete_modif-2026-1.pdf | ordres match field |
+Arbalète | Note d’arbitrage | Nouvelle cible IAU et décompte des points | 2023-09 | Arbalète | | Cibles | fr | 2023/09/IAU-niouvelle-cible-2023.pdf | comptage score |
+Armes anciennes | Règlement | Règlement des armes anciennes MLAIC | 2026-06 | Armes anciennes | | Règles générales | fr | 2026/06/reglement-MLAIC-2024_V03-officielle.pdf | poudre noire |
+Armes anciennes | Règlement | Armes non recevables, fin de moratoire | 2022-04-08 | Armes anciennes | | Équipement | fr | 2022/04/Annexe-01-Armes-non-recevables-par-le-MLAIC-fin-moratoire-V02.pdf | récapitulatif technique poudre noire |
+Armes anciennes | Règlement | Récapitulatif sur les bretelles | 2026-02 | Armes anciennes | | Équipement | fr | 2026/02/resume-sur-les-bretelles.pdf | sangle poudre noire |
+Armes anciennes | Mémento | Arbitrer les armes anciennes | 2025-12 | Armes anciennes | | Conduite du tir | fr | 2025/12/Memento-arbitrage-Armes-Anciennes-2025.pdf | poudre noire mlaic |
+Armes anciennes | Mémento | Présentation des épreuves d’armes anciennes | 2026-02 | Armes anciennes | | Épreuves | fr | 2026/02/Presentation-Epreuves-Armes-Anciennes.pdf | poudre noire mlaic |
+Armes anciennes | Mémento | Tableau synoptique des épreuves MLAIC | 2020 | Armes anciennes | | Épreuves | fr | 2020/12/Tableau-synoptique-MLAIC-2020.pdf | poudre noire |
+Armes réglementaires (TAR) | Règlement | Règlement du tir aux armes réglementaires 2026-2027 | 2026-12 | TAR | | Règles générales | fr | 2026/12/CNS-TAR-Reglement-TAR-2026-2027.pdf | |
+Armes réglementaires (TAR) | Règlement | Note d’accompagnement du règlement TAR 2026-2027 | 2026-12 | TAR | | Règles générales | fr | 2026/12/CNS-TAR-Note-Accompagnement-2026-2027-1.pdf | changements |
+Armes réglementaires (TAR) | Mémento | Fiches de commandements TAR 2026-2027 | 2026-12 | TAR | | Commandements | fr | 2026/12/CNS-TAR-Fiches-Memento-Commandements-Vimp-2026-2027.pdf | ordres déroulé épreuves |
+Armes réglementaires (TAR) | Mémento | Le petit TAR-bitre 2026-2027 | 2026-12 | TAR | | Conduite du tir | fr | 2026/12/CNS-TAR-Le-petit-TAR-bitre-2026-2027.pdf | arbitre fascicule |
+Armes réglementaires (TAR) | Affiche et présentation | Affiche TAR 2026-2027 | 2026-12 | TAR | | Épreuves | fr | 2026/12/CNS-TAR-Affiche-TAR-2026-2027.pdf | |
+Armes réglementaires (TAR) | Affiche et présentation | Présentation du TAR 2026-2027 | 2026-12 | TAR | | Épreuves | fr | 2026/12/CNS-TAR-Fascicule-presentation-TAR-2026-2027.pdf | fascicule |
+Armes réglementaires (TAR) | Affiche et présentation | Historique du règlement TAR | 2020-12 | TAR | | Règles générales | fr | 2020/12/Historique-Evolution-reglement-TAR.pdf | évolution |
+Armes réglementaires (TAR) | Mémento | Fiches de commandements TAR 2025-2026 | 2026-01-12 | TAR | | Commandements | fr | 2026/01/CNS-TAR-Fiches-Memento-Commandements-Vimp-2025-2026-Diffusion-20260112.pdf | ordres déroulé épreuves | Saison passée : préférez la version 2026-2027
+Armes réglementaires (TAR) | Mémento | Le petit TAR-bitre 2025-2026 | 2026-01-12 | TAR | | Conduite du tir | fr | 2026/01/CNS-TAR-Le-petit-TAR-bitre-2025-2026-Diffusion-20260112.pdf | arbitre fascicule | Saison passée : préférez la version 2026-2027
+Silhouettes métalliques | Règlement | Règlement des silhouettes métalliques IMSSU | 2025-03 | Silhouettes métalliques | | Règles générales | fr | 2025/09/Reglement-IMSSU-Francais-mars-2025-publication2-1.pdf | |
+Silhouettes métalliques | Note d’arbitrage | Note explicative sur le règlement IMSSU | 2025-09 | Silhouettes métalliques | | Règles générales | fr | 2025/09/NOTE-IMSSU-publication.pdf | |
+Silhouettes métalliques | Mémento | Arbitrer les silhouettes métalliques | 2025-12 | Silhouettes métalliques | | Conduite du tir | fr | 2025/12/Memento-silhouette-metallique-decembre-2025.pdf | imssu |
+Bench-rest | Règlement | Règlement du bench-rest WBSF | 2017 | Bench-rest | | Règles générales | fr | 2021/05/reglement_benchrest_2017_traduction_2019_4_diffusion-converti.pdf | benchrest |
+Bench-rest | Règlement | Règlement du bench-rest au score | 2019 | Bench-rest | | Règles générales | fr | 2021/05/R%C3%A8glement-Benchrest-FFTir_Tir-au-score-2019-final.pdf | benchrest wbsf |
+Bench-rest | Règlement | Règlement rimfire WBSF, en français | 2025-03-15 | Bench-rest | | Règles générales | fr | 2025/03/Reglement-WBSF-V8-1_11_2024_WBSF_Version_8_VF_15_03_2025.pdf | benchrest 22 lr |
+Bench-rest | Règlement | Règlement rimfire WBSF, en anglais | 2022-11-01 | Bench-rest | | Règles générales | en | 2023/02/2022_WBSF_Rimfire_RULEBOOK_version7.pdf | benchrest 22 lr rulebook |
+Bench-rest | Règlement | Règlement rimfire et carabine à air WRABF | 2026-02 | Bench-rest | | Règles générales | fr | 2026/02/wrabf-1.pdf | benchrest 22 lr air rifle |
+Bench-rest | Mémento | Arbitrer le bench-rest | 2020-12 | Bench-rest | | Conduite du tir | fr | 2020/12/memento_bench_rest.pdf | benchrest |
+Vitesse et ISR | Règlement | Tir sportif de vitesse, armes de poing (IPSC) | 2012-01 | Tir de vitesse | | Règles générales | fr | 2020/12/ipsc_armes_de_poing_edition_jan_2012_version_francaise_2.pdf | tsv |
+Vitesse et ISR | Règlement | Règlement ISR | 2024-02 | ISR | | Règles générales | fr | 2024/03/Reglement-ISR-Fevrier-2024.pdf | |
+Vitesse et ISR | Règlement | Annexe ISR : armes autorisées | 2023-01 | ISR | | Équipement | fr | 2023/01/Liste-armes-ISR-V5-OK.pdf | liste |
+Vitesse et ISR | Règlement | Règlement mini ISR | 2026-08-11 | ISR | | Règles générales | fr | 2026/08/Reglement-MINI-ISR-110826.pdf | |

@@ -23,6 +23,7 @@
     'le-juge-arbitre.html': ['Le juge-arbitre', 'index.html'],
     'devenir-juge-arbitre.html': ['Devenir juge-arbitre', 'index.html'],
     'arbitrage-par-discipline.html': ['Par discipline', 'index.html'],
+    'bibliotheque.html': ['Bibliothèque', 'index.html'],
     'reviser.html': ['Réviser', 'index.html'],
     'questions-frequentes.html': ['Questions fréquentes', 'index.html'],
     'a-propos.html': ['À propos', 'index.html'],
