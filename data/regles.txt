@@ -1,0 +1,385 @@
+# Table des règles ISSF pour la recherche par numéro de bibliotheque.html. Après modification : python3 outils/regles.py
+# @doc chapitre | nom affiché | titre du document dans data/bibliotheque.txt | fichier dont les pages ont été relevées | précision des pages (exacte ou environ)
+#   Si la FFTir publie une nouvelle version, outils/regles.py prévient : relever de nouveau les pages.
+# numéro | titre (vide : la règle n'a pas de titre dans le règlement) | page ou pages
+# @france numéro | ce qui change en France
+@doc 6 | Règles techniques générales | Règles techniques générales ISSF | Reglement_ISSF_2025_RTG_diffusion.pdf | exacte
+6.1 | Généralités | 12
+6.1.1 | Objectif et but des règles | 12
+6.1.2 | Application des règles générales et spécifiques | 12
+6.1.3 | Contenu des règles techniques | 12
+6.1.4 | Règles de base sur les équipements et vêtements | 12
+6.1.5 | Organisation et supervision des championnats | 13
+6.2 | Sécurité | 13
+6.2.1 | Généralités | 13
+6.2.2 | Manipulation des armes | 13
+6.2.3 | Commandements | 14
+6.2.4 | Exigences de sécurité supplémentaires | 15
+6.2.5 | Protections auditives | 15
+6.2.6 | Protections oculaires | 15
+6.3 | Cibles | 15
+6.3.1 | Caractéristiques générales des cibles | 15
+6.3.2 | Cibles électroniques (EST) | 15
+6.3.3 | Caractéristiques des cibles ISSF | 16
+6.3.4 | Cibles officielles ISSF | 17
+6.3.5 | Contrôle des cibles | 25
+6.3.6 | Plateaux d’argile | 26
+6.4 | Stands de tir et installations | 28
+6.4.1 | Exigences générales | 28
+6.4.2 | Locaux administratifs et généraux | 28
+6.4.3 | Stands à 10 m, 25 m, 50 m et 300 m | 29
+6.4.4 | Indicateurs de vent à 50 m et 300 m | 29
+6.4.5 | Distances de tir | 30
+6.4.6 | Emplacement du centre des cibles | 30
+6.4.7 | Caractéristiques générales des postes de tir | 31
+6.4.8 | Postes de tir à 300 m | 32
+6.4.9 | Postes de tir à 50 m | 32
+6.4.10 | Postes de tir à 10 m | 32
+6.4.11 | Postes de tir à 25 m | 32
+6.4.12 | Temps d’apparition des cibles à 25 m | 33
+6.4.13 | Réglage des cibles électroniques à 25 m | 33
+6.4.14 | Éclairage des stands intérieurs | 33
+6.4.15 | Caractéristiques des stands de cible mobile | 34
+6.4.16 | Stands de cible mobile | 34
+6.4.17 | Installations de tir aux plateaux | 35
+6.4.18 | Stands de fosse | 35
+6.4.19 | Stands de skeet | 39
+6.5 | Jauges et instruments de mesure | 41
+6.5.1 | Mesure de l’épaisseur | 41
+6.5.2 | Mesure de la rigidité | 42
+6.5.3 | Flexibilité des semelles | 42
+6.6 | Gestion d’un championnat | 43
+6.6.1 | Programme et planning | 43
+6.6.2 | Réunion technique | 44
+6.6.3 | Entraînements | 44
+6.6.4 | Inscription et confirmation | 44
+6.6.5 | Listes de départ | 44
+6.6.6 | Attribution des postes, carabine et pistolet | 44
+6.7 | Vêtements et équipements de tir | 46
+6.7.1 | | 46
+6.7.2 | | 46
+6.7.3 | | 46
+6.7.4 | Caractéristiques des vêtements et équipements | 46
+6.7.5 | Code vestimentaire | 46
+6.7.6 | Contrôle des équipements | 46
+6.7.7 | Dossards et articles portés par les athlètes | 47
+6.7.8 | Cache-œil | 47
+6.7.9 | Tests après la compétition | 48
+6.8 | Jurys de la compétition | 48
+6.8.1 | | 48
+6.8.2 | | 48
+6.8.3 | | 48
+6.8.4-16 | | 49
+6.9 | Rôles des officiels du comité d’organisation | 49
+6.9.1 | Chef de pas de tir | 49
+6.9.2 | Arbitre de pas de tir | 50
+6.9.3 | Chef du bureau de classement (RTS) | 50
+6.9.4 | Arbitre du bureau de classement (RTS) | 50
+6.10 | Compétitions sur cibles électroniques | 50
+6.10.1 | Techniciens des cibles électroniques | 50
+6.10.2 | Arbitre de cibles électroniques | 50
+6.10.3 | Fonctions des jurys pour les cibles électroniques | 50
+6.10.4 | Tir sur cibles électroniques | 51
+6.10.5 | Contestation d’un impact pendant les essais | 51
+6.10.6 | Défaut du ruban papier ou caoutchouc | 51
+6.10.7 | Contestation de la valeur d’un coup | 51
+6.10.8 | Examen après la contestation d’un résultat | 52
+6.10.9 | Pannes des cibles électroniques | 52
+6.11 | Procédures de compétition | 53
+6.11.1 | Épreuves à 10 m, 50 m et 300 m | 53
+6.11.2 | Règles propres au 10 m | 54
+6.11.3 | Interruptions de tir | 55
+6.11.4 | Arrivée tardive d’un athlète | 55
+6.11.5 | Trop de coups tirés | 55
+6.11.6 | Tirs croisés | 55
+6.11.7 | Gêne | 55
+6.11.8 | Règles spéciales | 56
+6.11.9 | Qualification et élimination | 56
+6.11.10 | Épreuves par équipes | 61
+6.12 | Conduite des athlètes et des officiels | 61
+6.12.1 | | 61
+6.12.2 | | 61
+6.12.3 | Obligations du responsable d’équipe | 62
+6.12.4 | Obligations de l’athlète | 62
+6.12.5 | Coaching pendant une compétition | 62
+6.12.6 | Pénalités pour infraction au règlement | 62
+6.13 | Incidents de tir | 63
+6.13.1 | | 63
+6.13.2 | Incidents admis ou non admis | 63
+6.13.3-8 | | 64
+6.14 | Résultats et classement | 64
+6.14.1-4 | | 64
+6.14.5-6 | | 65
+6.14.7-8 | | 66
+6.14.9 | Records du monde | 66
+6.15 | Barrages | 66
+6.15.1 | Barrage individuel | 66
+6.15.2 | Barrage aux plateaux | 66
+6.15.3 | Barrage à la cible mobile | 66
+6.15.4 | Barrage des épreuves olympiques avec finale | 66
+6.15.5 | Barrage par équipes | 66
+6.16 | Réclamations et appels | 67
+6.16.1 | Traitement des réclamations et appels | 67
+6.16.2 | Réclamations verbales | 67
+6.16.3 | Réclamations écrites | 67
+6.16.4 | | 67
+6.16.5 | Réclamations sur les résultats | 67
+6.16.6 | Appels | 68
+6.16.7 | | 68
+6.17 | Finales individuelles, carabine et pistolet | 68
+6.17.1 | Procédures générales des finales | 68
+6.17.2 | Finales à 10 m | 73
+6.17.3 | Finales carabine 50 m, 3 positions | 75
+6.17.4 | Finale pistolet vitesse 25 m, hommes | 78
+6.17.5 | Finale pistolet 25 m, dames | 83
+6.17.6 | Remise des récompenses | 84
+6.18 | Équipes mixtes, carabine et pistolet | 84
+6.18.1 | Épreuves à air 10 m | 84
+6.18.2 | Qualification | 85
+6.18.3 | Finale | 86
+6.18.4 | Procédure de la finale | 88
+6.19 | Imprimés | 88
+6.20 | Code vestimentaire | 99
+6.20.1 | Généralités | 99
+6.20.2 | Tenue des athlètes | 99
+6.20.3 | Articles interdits | 100
+6.20.4 | Tenue des entraîneurs et officiels | 100
+6.20.5 | Photographes, commentateurs et équipes de télévision | 100
+6.20.6 | Application du code vestimentaire | 100
+6.21 | Index | 101
+@doc 7 | Carabine | Règles de la carabine ISSF | Reglement_ISSF_2025_Carabine_diffusion.pdf | exacte
+7.1 | Généralités | 4
+7.1.1-4 | | 4
+7.2 | Sécurité | 4
+7.3 | Stands et cibles | 4
+7.4 | Carabines et munitions | 4
+7.4.1 | Règles communes à toutes les carabines | 4
+7.4.2 | Carabines standard 300 m et à air 10 m | 5
+7.4.3 | Carabines standard 300 m seulement | 7
+7.4.4 | Carabines à air 10 m seulement | 7
+7.4.5 | Carabines 50 m | 10
+7.4.6 | Munitions | 11
+7.5 | Habillement | 11
+7.5.1 | Règles générales de l’habillement | 11
+7.5.2 | Mesures des vêtements | 12
+7.5.3 | Chaussures de tir | 13
+7.5.4 | Vestes de tir | 13
+7.5.5 | Pantalons de tir | 15
+7.5.6 | Gants de tir | 17
+7.5.7 | Sous-vêtements | 17
+7.5.8 | Équipements et accessoires | 17
+7.6 | Définitions et règlement des épreuves | 19
+7.6.1 | Positions de tir | 19
+7.7 | Épreuves de carabine | 20
+7.7.1 | Ordre des positions, 50 m et 300 m | 20
+7.7.2 | Préparation et tirs d’essai | 20
+7.7.3 | Carabine 3 positions | 20
+7.7.4 | Tableau des épreuves | 21
+7.7.5 | Caractéristiques des carabines | 22
+7.8 | Index | 23
+@doc 8 | Pistolet | Règles du pistolet ISSF | Reglement_ISSF_2025_Pistolet_diffusion.pdf | exacte
+8.1 | Généralités | 5
+8.1.1-5 | | 5
+8.2 | Sécurité | 5
+8.3 | Stands et cibles | 5
+8.4 | Pistolets, crosses et munitions | 5
+8.4.1 | Règles communes à tous les pistolets | 5
+8.4.2 | Mesure du poids de détente | 10
+8.4.3 | Règles propres aux pistolets 25 m, 50 m et 10 m | 11
+8.4.4 | Munitions | 11
+8.5 | Chaussures de l’athlète | 12
+8.5.1-4 | | 12
+8.5.5 | Appareil de mesure de la flexibilité | 12
+8.5.6 | Flexibilité des semelles | 12
+8.6 | Accessoires de tir | 12
+8.6.1 | Télescopes | 12
+8.6.2 | Boîtes de transport des pistolets | 12
+8.6.3 | Supports de pistolet | 12
+8.7 | Procédures et règles des épreuves | 12
+8.7.1 | Position de tir | 13
+8.7.2 | Position « PRÊT » | 13
+8.7.3 | Mauvaise position du bras | 13
+8.7.4 | Procédure pour une mauvaise position du bras | 13
+8.7.5 | Épreuves de pistolet | 14
+8.7.6 | Règles de compétition | 14
+8.8 | Interruptions de tir et irrégularités | 18
+8.8.1 | Interruptions de tir à 25 m | 18
+8.8.2 | Tirs irréguliers à 25 m | 18
+8.8.3 | Commandements incorrects à 25 m | 18
+8.8.4 | Gêne de l’athlète | 19
+8.8.5 | Réclamation pour un temps incorrect | 19
+8.9 | Incidents de tir à 25 m | 20
+8.9.1 | | 20
+8.9.2 | Réparation ou remplacement d’un pistolet | 20
+8.9.3 | Incidents de fonctionnement à 25 m | 20
+8.9.4 | Définition des incidents de fonctionnement | 20
+8.10 | Panne des cibles électroniques ou papier | 22
+8.10.1 | Panne de toutes les cibles ou d’une section | 22
+8.10.2 | Panne d’une cible ou d’un groupe de cibles | 22
+8.10.3 | Coup non enregistré ou non affiché | 22
+8.11 | Tableau des épreuves de pistolet | 23
+8.12 | Caractéristiques des pistolets | 24
+8.13 | Index | 25
+@doc 9 | Plateau | Règles du plateau ISSF | Reglement-ISSF-2026-Version-novembre-26.pdf | environ
+9.1 | Généralités | 2
+9.1.1-6 | | 2
+9.2 | Sécurité | 2
+9.2.1 | | 2
+9.2.2 | Transport des fusils | 2
+9.2.3 | Exercices de visée | 2
+9.2.4 | Tir et essai de tir | 2
+9.2.5 | Commandement « ARRÊT » | 3
+9.2.6 | Commandements | 3
+9.2.7 | Protection des yeux et des oreilles | 3
+9.3 | Stands et cibles | 3
+9.4 | Équipement et munitions | 3
+9.4.1 | Restrictions sur l’équipement | 3
+9.4.2 | Fusils | 4
+9.4.3 | Munitions | 6
+9.5 | Officiels de compétition | 6
+9.5.1 | Généralités | 6
+9.5.2 | Jury | 7
+9.5.3 | Responsable de tir principal | 7
+9.5.4 | Arbitre en chef | 8
+9.5.5 | Arbitres | 8
+9.5.6 | Arbitres assistants | 11
+9.6 | Épreuves et procédures | 12
+9.6.1 | Épreuves de plateau | 12
+9.6.2 | Entraînement | 13
+9.7 | Plateaux réguliers, irréguliers, touchés, manqués | 14
+9.7.1 | Plateau régulier | 14
+9.7.2 | Plateau irrégulier | 14
+9.7.3 | Plateau cassé | 14
+9.7.4 | Plateau touché (hit) | 15
+9.7.5 | Plateau manqué (lost) | 15
+9.7.6 | Plateau non conforme (no target) | 16
+9.8 | Fosse olympique | 16
+9.8.1 | Conduite d’un tour de fosse | 16
+9.8.2 | Distances, angles et hauteurs des plateaux | 18
+9.8.3 | Vérifications du jury | 19
+9.8.4 | Règles générales de tir | 20
+9.9 | Skeet | 23
+9.9.1 | Conduite d’une manche de skeet | 23
+9.9.2 | Procédures de compétition | 24
+9.9.3 | Distances et hauteurs des plateaux | 27
+9.9.4 | Position « PRÊT » | 28
+9.9.5 | Règles générales de tir au skeet | 29
+9.10 | Administration de la compétition | 33
+9.10.1 | Horaires de tir | 33
+9.10.2 | Formation des équipes | 34
+9.11 | Incidents de fonctionnement | 37
+9.11.1 | Définition d’un incident | 37
+9.11.2 | Sélection du canon | 37
+9.11.3 | Procédure en cas d’incident | 37
+9.11.4 | Après la déclaration d’une panne | 38
+9.11.5 | Terminer un tour de rattrapage | 39
+9.12 | Vêtements et équipements | 40
+9.12.1 | Vêtements des athlètes | 40
+9.12.2 | Dossards | 41
+9.12.3 | Identité nationale (CIO) | 41
+9.12.4 | Œillères | 42
+9.13 | Résultats, temps et pointage (RTS) | 42
+9.13.1 | Bureau de classement (RTS) | 42
+9.13.2 | Procédures de notation | 44
+9.13.3 | Tableaux de score manuels | 46
+9.13.4 | Résultats et classements | 47
+9.13.5 | Épreuves par équipe et équipe mixte | 47
+9.14 | Égalités et barrages | 48
+9.14.1 | Compétitions avec finale | 48
+9.14.2 | Procédure de barrage (shoot-off) | 49
+9.14.3 | Compétitions sans finale | 54
+9.15 | Infractions aux règles | 55
+9.15.1 | | 55
+9.15.2 | Avertissement (carton jaune) | 55
+9.15.3 | Infractions techniques | 56
+9.15.4 | Déduction (carton vert) | 57
+9.15.5 | Disqualification (carton rouge) | 58
+9.16 | Réclamations et appels | 59
+9.16.1 | Désaccord avec l’arbitre pendant un tour | 59
+9.16.2 | Réclamations verbales | 60
+9.16.3 | Réclamations écrites | 60
+9.16.4 | Appels | 61
+9.17 | Finales olympiques | 62
+9.17.1 | Finales individuelles | 62
+9.17.2 | Format des finales | 62
+9.17.3 | Procédure des finales | 62
+9.17.4 | Procédures de compétition | 65
+9.17.5 | Déroulement des finales individuelles | 70
+9.17.6 | Pannes pendant la finale | 71
+9.17.7 | Réclamations pendant la finale | 72
+9.17.8 | Arbitrage vidéo (VAR) | 72
+9.17.9 | Décision après l’arbitrage vidéo | 73
+9.18 | Équipes mixtes, fosse et skeet | 74
+9.18.1 | Généralités | 74
+9.18.2 | Qualification | 75
+9.18.3 | Procédure en cas d’égalité | 75
+9.18.4 | Finale | 75
+9.18.5 | Déroulement des finales mixtes | 79
+9.19 | Épreuves par équipe | 82
+9.19.1 | Généralités | 82
+9.20 | Dessins et tableaux | 82
+9.20.1 | Angles horizontaux de la fosse | 82
+9.20.2 | Réglage des lanceurs | 83
+@doc 10 | Cible mobile | Règles de la cible mobile ISSF | Reglement_ISSF_2023_CibleMobile_HC.pdf | exacte
+10.1 | Généralités | 5
+10.1.1-4 | | 5
+10.2 | Sécurité | 5
+10.3 | Cibles et stands | 5
+10.4 | Carabines 50 m et 10 m | 5
+10.4.1 | Poids | 5
+10.4.2 | Plaque de couche | 5
+10.4.3 | Organes de visée | 5
+10.4.4 | Carabines 10 m | 6
+10.4.5 | Contrôles avant et après la compétition | 6
+10.5 | Vêtements | 6
+10.5.1 | Bande repère | 6
+10.6 | Officiels de la compétition | 7
+10.6.1 | Arbitre principal de stand | 7
+10.6.2 | Arbitre principal assistant | 7
+10.6.3 | Arbitre de stand | 7
+10.6.4 | Greffier, cibles papier | 7
+10.6.5 | Arbitre de pas de tir | 7
+10.6.6 | Arbitre de fosse, cibles papier | 8
+10.6.7 | Règles propres au 10 m | 8
+10.6.8 | Technicien des cibles électroniques | 8
+10.7 | Procédures et règles des épreuves | 8
+10.7.1 | Positions | 8
+10.7.2 | Épreuves à 50 m et 10 m | 8
+10.7.3 | Règles de compétition | 9
+10.7.4 | Procédures de tir | 9
+10.8 | Match des médailles | 11
+10.8.1-15 | | 11
+10.8.16-17 | | 12
+10.9 | Infractions et règles de conduite | 12
+10.9.1 | Préparation | 12
+10.9.2 | Tireur absent | 12
+10.9.3 | Mauvaise position | 12
+10.10 | Incidents de fonctionnement | 12
+10.10.1 | Vérifications | 12
+10.10.2 | Décisions | 12
+10.10.3 | Incidents non admis | 12
+10.10.4 | Incidents admis | 12
+10.10.5 | Réparations | 13
+10.10.6 | Continuité d’une passe | 13
+10.10.7 | Lunette défectueuse | 13
+10.11 | Pannes des cibles électroniques à 10 m | 13
+10.11.1 | Panne de toutes les cibles | 13
+10.11.2 | Panne d’une seule cible | 13
+10.11.3 | Coup non enregistré ou non affiché | 13
+10.12 | Barrages | 13
+10.12.1 | Égalités individuelles | 13
+10.12.2 | Égalités par équipes | 14
+10.13 | Tableau des carabines et des épreuves | 15
+10.14 | Dessins | 15
+10.15 | Index | 16
+@france 6.2.4.2 | Bouteille d’air ou de CO2 à la validité dépassée : pas de sanction, seulement des conseils.
+@france 6.4.11.8 | À 25 m, les écrans de séparation déjà en place peuvent toujours servir.
+@france 6.7.5 | Le code vestimentaire à appliquer est celui du règlement de gestion sportive (RGS) de la FFTir.
+@france 6.7.6.2.g | La limite de dix ans pour les bouteilles d’air ou de CO2 n’est pas appliquée.
+@france 6.20 | Le code vestimentaire à appliquer est celui du règlement de gestion sportive (RGS) de la FFTir. La note de la FFTir le cite sous son ancien numéro, 6.22.
+@france 7.5.2 | La rigidité et l’épaisseur des vestes et des pantalons ne sont pas contrôlées.
+@france 7.5.4.5 | La règle sur les coutures sous le coude de la veste n’est pas appliquée.
+@france 7.5.8.7 | Le renfort du pantalon sous les fesses reste autorisé sans la pièce séparée. Le renfort de talon est possible si celui du pantalon a été retiré.
+@france 8.4.4 | La vitesse des munitions de pistolet vitesse 25 m et le poids des balles ne sont pas contrôlés (règles 8.4.4.1 et 8.4.4.2).
+@france 8.5.6 | La souplesse des semelles n’est pas contrôlée.
+@france 8.6.3 | L’arme peut être posée sur un support ou une boîte. Table et support ne dépassent pas 1 m de haut, sauf à 25 m.
