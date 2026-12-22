@@ -7,8 +7,8 @@ H = SRC + '/handi'
 P = SRC + '/pistol'
 J = os.environ.get('OUT', '.')
 DOM = 'https://juge.montirsportif.com/'
-ACC = '#A61E4D'
-ACC_ID = 'a61e4d'
+ACC = '#C00D1E'
+ACC_ID = 'c00d1e'
 TODAY = '2026-12-12'
 
 # ---------- fichiers communs ----------
@@ -18,7 +18,7 @@ os.makedirs(J + '/js', exist_ok=True); os.makedirs(J + '/img/illus', exist_ok=Tr
 for f in ['icones.svg', 'logo.webp', 'logo.png'] + [x for x in os.listdir(H + '/img') if x.startswith('picto-') or x.startswith('fftir-ecole-de-tir')]:
     shutil.copy(H + '/img/' + f, J + '/img/' + f)
 # illustrations recolorées dans la couleur du site
-ILL = {'shield': 'shield-5a6676', 'stairs': 'stairs-12938a', 'commands': 'commands-c6302c', 'book': 'book-a61e4d',
+ILL = {'shield': 'shield-5a6676', 'stairs': 'stairs-12938a', 'commands': 'commands-c6302c', 'book': 'book-c00d1e',
        'faq': 'faq-44546a', 'team': 'team-44546a', 'map': 'map-44546a', 'calendar': 'calendar-12938a', 'compass': 'compass-44546a'}
 for k, src in ILL.items():
     s = open(P + '/img/illus/' + src + '.svg').read()

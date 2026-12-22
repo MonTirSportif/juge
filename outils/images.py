@@ -12,7 +12,7 @@ import cairocffi as cairo
 from PIL import Image
 NAVY = (0x1b/255, 0x3d/255, 0x8f/255)
 RED = (0xa6/255, 0x1e/255, 0x4d/255)
-ACC = '#A61E4D'
+ACC = '#C00D1E'
 
 
 def jacket(cx, cy, s, cr, col=RED):

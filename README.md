@@ -8,7 +8,7 @@ mêmes scripts (`js/nav.js`, `js/search.js`, `js/share.js`, `js/listen.js`), app
 - Pages : `index.html`, `le-juge-arbitre.html`, `devenir-juge-arbitre.html`, `arbitrage-par-discipline.html`, `bibliotheque.html`, `reviser.html`,
   `questions-frequentes.html`, `a-propos.html`, `plan-du-site.html`, `c-est-nouveau.html`.
 - Les parties encore à rédiger sont marquées par un encadré « En préparation » (`<div class="wip">`).
-- Couleur du site : #A61E4D (la veste rouge).
+- Couleur du site : #C00D1E (la veste rouge).
 - Le squelette a été fabriqué une fois par `outils/build.py` et `outils/images.py`, à partir des dépôts handi et pistol.
   On modifie ensuite les pages directement : relancer ces scripts réécrirait les pages.
 - Bibliothèque : les documents sont dans `data/bibliotheque.txt` (une ligne par document) ; `python3 outils/bibliotheque.py` puis `python3 outils/index_bibliotheque.py` mettent à jour la page et la recherche.
