@@ -65,7 +65,7 @@ FOOT = '''<footer> <img class="footlogo" src="img/logo.webp" alt="MonTirSportif"
 </footer>
 
 <script src="js/share.js?v=20261212j"></script>
-<script src="js/nav.js?v=20261212j" defer></script>
+<script src="js/nav.js?v=20261224mlaic" defer></script>
 <script src="js/search.js?v=20261212j" data-base=""></script>
 <script src="js/listen.js"></script>
 <script>(function(){function o(){var h=decodeURIComponent(location.hash.slice(1));if(!h)return;var t=document.getElementById(h);if(!t)return;if(t.tagName==="SECTION"){var m=t.querySelector(":scope>details.sec-more");if(m)m.open=true;}var d=t.closest("details");while(d){d.open=true;d=d.parentElement&&d.parentElement.closest("details");}if(t.tagName!=="SECTION")setTimeout(function(){t.scrollIntoView();},0);}window.addEventListener("hashchange",o);if(document.readyState!=="loading")o();else document.addEventListener("DOMContentLoaded",o);})();</script>
@@ -351,7 +351,7 @@ sw = re.sub(r"var VERSION = '[^']*';", "var VERSION = 'mts-juge-2026-12-12';", s
 pre = ['./', 'img/icones.svg'] + sorted(p for p in pages if p != 'index.html') + ['index.html', 'offline.html', 'css/site.css?v=20261209b'] + \
       ['fonts/' + f for f in sorted(os.listdir(J + '/fonts')) if f.endswith('.woff2')] + \
       ['img/app/apple-touch-icon-v2.png', 'img/app/icone-192-v2.png', 'img/app/icone-512-v2.png', 'img/logo.webp', 'img/picto-juge.webp', 'img/favicon-juge.png',
-       'js/listen.js', 'js/nav.js?v=20261212j', 'js/search.js?v=20261212j', 'js/share.js?v=20261212j', 'manifest.webmanifest']
+       'js/listen.js', 'js/nav.js?v=20261224mlaic', 'js/search.js?v=20261212j', 'js/share.js?v=20261212j', 'manifest.webmanifest']
 sw = re.sub(r'var PRECACHE = \[.*?\];', 'var PRECACHE = ' + json.dumps(pre, indent=2, ensure_ascii=False) + ';', sw, flags=re.S)
 assert 'handi' not in sw.lower()
 open(J + '/sw.js', 'w').write(sw)
