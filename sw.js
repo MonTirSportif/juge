@@ -1,11 +1,15 @@
 /* MonTirSportif – site Juge : fonctionnement hors connexion (application installable).
    À chaque modification importante du site, augmenter VERSION pour que les téléphones récupèrent la nouvelle version. */
-var VERSION = 'mts-juge-2026-12-24-mlaic-sans-activite';
+var VERSION = 'mts-juge-2026-12-25-arbitrage';
 var PRECACHE = [
   "./",
   "img/icones.svg",
   "a-propos.html",
   "arbitrage-par-discipline.html",
+  "arbitrage-10m.html",
+  "arbitrage-25m.html",
+  "arbitrage-50m.html",
+  "arbitrage-ecole-de-tir.html",
   "c-est-nouveau.html",
   "devenir-juge-arbitre.html",
   "le-juge-arbitre.html",
@@ -29,8 +33,8 @@ var PRECACHE = [
   "img/favicon-juge.png",
   "js/bibliotheque.js?v=20261222d", "js/regles.js?v=20261222a",
   "js/listen.js",
-  "js/nav.js?v=20261224mlaic",
-  "js/search.js?v=20261222bib",
+  "js/nav.js?v=20261225arb",
+  "js/search.js?v=20261225arb",
   "js/share.js?v=20261212jq14",
   "manifest.webmanifest"
 ];
