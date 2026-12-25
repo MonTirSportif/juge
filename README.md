@@ -5,7 +5,7 @@ https://juge.montirsportif.com/ — le juge-arbitre de tir sportif (site en fran
 Site statique construit sur le modèle des sites Pistolet et Handi : même feuille de style (`css/site.css`),
 mêmes scripts (`js/nav.js`, `js/search.js`, `js/share.js`, `js/listen.js`), application installable (`sw.js`, `manifest.webmanifest`).
 
-- Pages : `index.html`, `le-juge-arbitre.html`, `devenir-juge-arbitre.html`, `arbitrage-par-discipline.html`, `arbitrage-10m.html`, `arbitrage-25m.html`, `arbitrage-50m.html`, `arbitrage-ecole-de-tir.html`, `bibliotheque.html`, `reviser.html`,
+- Pages : `index.html`, `le-juge-arbitre.html`, `devenir-juge-arbitre.html`, `arbitrage-par-discipline.html`, `arbitrage-10m.html`, `arbitrage-25m.html`, `arbitrage-50m.html`, `arbitrage-ecole-de-tir.html`, `bibliotheque.html`, `reviser.html`, `organisation-arbitrage.html`, `quiz.html`, `disciplines-en-bref.html`,
   `questions-frequentes.html`, `a-propos.html`, `plan-du-site.html`, `c-est-nouveau.html`.
 - Les parties encore à rédiger sont marquées par un encadré « En préparation » (`<div class="wip">`).
 - Couleur du site : #C00D1E (la veste rouge).
