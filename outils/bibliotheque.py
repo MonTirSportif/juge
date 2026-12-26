@@ -28,6 +28,7 @@ def org(u): return 'ISSF' if 'issf-sports.org' in u else 'WSPS (para-tir)' if 'p
 LG = {'fr': 'Français', 'en': 'Anglais'}
 def ext(u):
     u = u.lower()
+    if u.endswith('/shooting/rules'): return 'Page'
     return 'ZIP' if u.endswith('zip') else 'Excel' if u.endswith('xlsx') else 'Word' if u.endswith('docx') else 'PDF'
 for x in docs: x['org'] = org(x['u']); x['lgn'] = LG[x['lg']]
 def item(x):
