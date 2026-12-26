@@ -1,6 +1,6 @@
 /* MonTirSportif – site Juge : fonctionnement hors connexion (application installable).
    À chaque modification importante du site, augmenter VERSION pour que les téléphones récupèrent la nouvelle version. */
-var VERSION = 'mts-juge-2026-12-25-quiz';
+var VERSION = 'mts-juge-2026-12-25-quiz-anciens';
 var PRECACHE = [
   "./",
   "img/icones.svg",
